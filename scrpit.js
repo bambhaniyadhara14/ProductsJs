@@ -74,7 +74,7 @@ const products = [
         img: "https://images.unsplash.com/photo-1587829741301-dc798b83add3"
     }
 ];
-localStorage.setItem("products", JSON.stringify(products));
+// localStorage.setItem("products", JSON.stringify(products));
 
 
 function addProduct() {

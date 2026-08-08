@@ -91,12 +91,12 @@ The data remains available even after:
 
 This project demonstrates basic **CRUD functionality**.
 
-| Operation | Description |
-|----------|-------------|
-| 🟢 Create | Add a new product |
-| 🔵 Read | Display stored products |
+| Operation | Description              |
+| --------- | ------------------------ |
+| 🟢 Create | Add a new product        |
+| 🔵 Read   | Display stored products  |
 | 🟡 Update | Edit product information |
-| 🔴 Delete | Remove a product |
+| 🔴 Delete | Remove a product         |
 
 ---
 
@@ -174,18 +174,6 @@ The dropdown menu allows users to sort products by price:
 
 ---
 
-## 🧩 Main JavaScript Functions
-
-| Function | Purpose |
-|----------|---------|
-| `addProduct()` | Adds a new product |
-| `displayProducts()` | Displays products dynamically |
-| `getProducts()` | Sorts products according to price |
-| `editProduct()` | Updates product information |
-| `deleteProduct()` | Deletes a product |
-
----
-
 ## 📂 Project Structure
 
 ```text
@@ -196,6 +184,7 @@ Product-Management-System
 ├── scrpit.js
 ├── product.png
 └── README.md
+```
 
 ---
 
