@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    
+    <section>
+        <h1>Product Management System</h1>
+        <div class="top-bar">
+            <button onclick="addProduct()" class="add">+Add Product</button>
+            <select class="dropdown" onchange="getProducts(this.value)">
+                <option value="">All Products</option>
+                <option value="price low to high">Price Low To High</option>
+                <option value="price high to low">Price High To Low</option>
+            </select>
+        </div>
+        <div class="wrapper"></div>
+    </section>
+    <script src="./scrpit.js"></script>
+
+</body>
+
+</html>
